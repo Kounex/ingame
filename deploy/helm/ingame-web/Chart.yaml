@@ -2,8 +2,8 @@ apiVersion: v2
 name: ingame-web
 description: InGame Flutter web runtime and static asset host
 type: application
-version: 0.7.43
-appVersion: "0.7.43"
+version: 0.7.44
+appVersion: "0.7.44"
 keywords:
   - flutter
   - web

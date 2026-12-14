@@ -2,8 +2,8 @@ apiVersion: v2
 name: ingame-api
 description: InGame FastAPI backend — social gaming coordination platform
 type: application
-version: 0.7.43
-appVersion: "0.7.43"
+version: 0.7.44
+appVersion: "0.7.44"
 keywords:
   - fastapi
   - gaming
