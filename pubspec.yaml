@@ -1,7 +1,7 @@
 name: ingame
 description: Social gaming coordination app - find time to play with friends.
 publish_to: 'none'
-version: 0.7.48+72
+version: 0.7.49+73
 
 environment:
   sdk: ^3.12.0
